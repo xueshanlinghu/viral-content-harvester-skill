@@ -1,0 +1,11 @@
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+# Generated content
+内容生产工作台/
+
+# Local caches
+.pytest_cache/
+__pycache__/
